@@ -1,0 +1,239 @@
+{
+    "월요일": [
+        {
+            "time": "07:30",
+            "activity": "음악 감상 및 하루 시작",
+            "done": false
+        },
+        {
+            "time": "08:00",
+            "activity": "영어 단어 암기",
+            "done": false
+        },
+        
+        {
+            "time": "12:00",
+            "activity": "점심 및 휴식",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "독서 및 자기계발",
+            "done": false
+        },
+        {
+            "time": "18:00",
+            "activity": "게임하기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "개인 공부 및 복습",
+            "done": false
+        }
+    ],
+    "화요일": [
+        {
+            "time": "07:30",
+            "activity": "하루 목표 세우기",
+            "done": false
+        },
+        {
+            "time": "08:00",
+            "activity": "수학 문제 풀기",
+            "done": false
+        },
+        
+        {
+            "time": "12:00",
+            "activity": "점심 및 자유시간",
+            "done": false
+        },
+       
+        {
+            "time": "14:00",
+            "activity": "산책 및 운동",
+            "done": false
+        },
+        {
+            "time": "18:00",
+            "activity": "유튜브 및 취미생활",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "게임하기",
+            "done": false
+        }
+    ],
+    "수요일": [
+        {
+            "time": "07:30",
+            "activity": "뉴스 및 시사 읽기",
+            "done": false
+        },
+        {
+            "time": "08:00",
+            "activity": "영어 공부",
+            "done": false
+        },
+       
+        {
+            "time": "12:00",
+            "activity": "점심 및 휴식",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "관심 분야 조사하기",
+            "done": false
+        },
+        {
+            "time": "18:00",
+            "activity": "게임하기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "독서 및 휴식",
+            "done": false
+        }
+    ],
+    "목요일": [
+        {
+            "time": "07:30",
+            "activity": "음악 감상",
+            "done": false
+        },
+       {
+            "time": "08:00",
+            "activity": "개인 공부",
+            "done": false
+        },
+        {
+            "time": "12:00",
+            "activity": "점심 및 자유시간",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "운동 및 산책",
+            "done": false
+        },
+        {
+            "time": "18:00",
+            "activity": "밀린 공부 정리",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "영화 및 유튜브 시청",
+            "done": false
+        }
+    ],
+    "금요일": [
+        {
+            "time": "07:30",
+            "activity": "하루 계획 세우기",
+            "done": false
+        },
+        {
+            "time": "08:00",
+            "activity": "영어 단어 복습",
+            "done": false
+        },
+        
+        {
+            "time": "12:00",
+            "activity": "점심 및 휴식",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "친구들과 연락하기",
+            "done": false
+        },
+        {
+            "time": "18:00",
+            "activity": "친구들과 게임하기",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "자유시간",
+            "done": false
+        }
+    ],
+    "토요일": [
+        {
+            "time": "09:00",
+            "activity": "늦잠 및 휴식",
+            "done": false
+        },
+        {
+            "time": "10:00",
+            "activity": "방 청소 및 정리",
+            "done": false
+        },
+        
+        {
+            "time": "12:00",
+            "activity": "점심 및 휴식",
+            "done": false
+        },
+       
+        {
+            "time": "14:00",
+            "activity": "친구들과 만나기",
+            "done": false
+        },
+        {
+            "time": "18:00",
+            "activity": "게임 및 취미생활",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "영화 감상",
+            "done": false
+        }
+    ],
+    "일요일": [
+        {
+            "time": "09:00",
+            "activity": "여유롭게 기상",
+            "done": false
+        },
+        {
+            "time": "10:00",
+            "activity": "독서 및 자기계발",
+            "done": false
+        },
+       
+        {
+            "time": "12:00",
+            "activity": "점심 및 휴식",
+            "done": false
+        },
+        {
+            "time": "14:00",
+            "activity": "다음 주 계획 세우기",
+            "done": false
+        },
+        {
+            "time": "16:00",
+            "activity": "개인 공부",
+            "done": false
+        },
+        {
+            "time": "18:00",
+            "activity": "게임 및 자유시간",
+            "done": false
+        },
+        {
+            "time": "20:00",
+            "activity": "한 주 마무리하기",
+            "done": false
+        }
+    ]
+}
